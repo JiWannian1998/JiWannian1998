@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-04T01:20:59.944469+00:00",
+  "checked_at": "2026-12-05T08:11:54.502424+00:00",
   "browser_tests": "success",
-  "release_sha": "eb5bdc7176d1f9ce469db60a936abfcb13b1d38b",
+  "release_sha": "c653aff5d25faa7c17cbab744326c5a3db859294",
   "checks": [
     {
-      "url": "https://rawcdn.githack.com/JiWannian1998/JiWannian1998/eb5bdc7176d1f9ce469db60a936abfcb13b1d38b/paper-radar/index.html",
+      "url": "https://rawcdn.githack.com/JiWannian1998/JiWannian1998/c653aff5d25faa7c17cbab744326c5a3db859294/paper-radar/index.html",
       "valid_site": false,
       "error": "HTTP Error 403: Forbidden"
     }
