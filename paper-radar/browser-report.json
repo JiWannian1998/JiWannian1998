@@ -1,5 +1,5 @@
 {
-  "tested_at": "2026-12-18T05:46:23.689173+00:00",
+  "tested_at": "2026-12-19T05:32:50.106089+00:00",
   "uses_real_collected_records": true,
   "passed": 28,
   "total": 28,
@@ -7,7 +7,7 @@
     {
       "name": "real_index_nonempty",
       "passed": true,
-      "detail": "3731"
+      "detail": "3736"
     },
     {
       "name": "catalog_has_36_sources",
