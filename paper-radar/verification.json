@@ -1,6 +1,6 @@
 {
   "environment": "GitHub-hosted live public-network collection",
-  "checked_at": "2026-12-24T06:27:18.951041+00:00",
+  "checked_at": "2026-12-25T06:34:18.063601+00:00",
   "sources_with_records": 27,
   "sources_total": 36,
   "counts": {
@@ -8,7 +8,7 @@
     "qje": 66,
     "jpe": 147,
     "ecta": 0,
-    "restud": 148,
+    "restud": 147,
     "nber": 1616,
     "eg": 28,
     "jeg": 98,
@@ -23,12 +23,12 @@
     "cps": 69,
     "pa": 43,
     "asr": 45,
-    "ajs": 101,
+    "ajs": 114,
     "sf": 208,
-    "esr": 41,
+    "esr": 43,
     "io": 42,
-    "isq": 109,
-    "jcr": 60,
+    "isq": 110,
+    "jcr": 59,
     "jpr": 0,
     "is": 32,
     "jjyj": 0,
@@ -86,9 +86,9 @@
         "url": "https://doi.org/10.1093/restud/rdaf103"
       },
       {
-        "title": "Bridges",
-        "date": "2025-12-23",
-        "url": "https://doi.org/10.1093/restud/rdaf104"
+        "title": "Costly Multidimensional Screening",
+        "date": "2025-12-24",
+        "url": "https://doi.org/10.1093/restud/rdaf105"
       }
     ],
     "nber": [
@@ -321,14 +321,14 @@
     ],
     "jcr": [
       {
-        "title": "The Impact of Terrorism on Democratic Support in Africa",
-        "date": "2025-12-23",
-        "url": "https://doi.org/10.1177/00220027251409402"
-      },
-      {
         "title": "Military Insubordination and International Coercion",
         "date": "2025-12-26",
         "url": "https://doi.org/10.1177/00220027251410091"
+      },
+      {
+        "title": "The Bombing of Hospitals and Rebel Responses in Civil War. Evidence from Syria",
+        "date": "2025-12-26",
+        "url": "https://doi.org/10.1177/00220027251407077"
       }
     ],
     "jpr": [],
@@ -376,7 +376,7 @@
     ],
     "sjjjyzz": []
   },
-  "records": 3850,
+  "records": 3864,
   "evidence": {
     "visited": 80,
     "discovered": 84,
@@ -401,7 +401,7 @@
       "scanned": 139,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "qje",
@@ -412,7 +412,7 @@
       "scanned": 66,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jpe",
@@ -423,7 +423,7 @@
       "scanned": 147,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "ecta",
@@ -434,18 +434,18 @@
       "scanned": 93,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "restud",
       "provider": "Crossref公共索引",
       "url": "https://api.crossref.org/journals/0034-6527/works",
-      "count": 148,
-      "index_total": 148,
-      "scanned": 148,
+      "count": 144,
+      "index_total": 147,
+      "scanned": 144,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "nber",
@@ -456,7 +456,7 @@
       "scanned": 1531,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "eg",
@@ -467,7 +467,7 @@
       "scanned": 28,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jeg",
@@ -478,7 +478,7 @@
       "scanned": 98,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "rs",
@@ -489,7 +489,7 @@
       "scanned": 128,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jue",
@@ -500,7 +500,7 @@
       "scanned": 66,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jrs",
@@ -511,18 +511,18 @@
       "scanned": 78,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "rsue",
       "provider": "Crossref公共索引",
       "url": "https://api.crossref.org/journals/0166-0462/works",
-      "count": 56,
-      "index_total": 56,
-      "scanned": 56,
+      "count": 55,
+      "index_total": 55,
+      "scanned": 55,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "apsr",
@@ -533,7 +533,7 @@
       "scanned": 92,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "ajps",
@@ -544,7 +544,7 @@
       "scanned": 73,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jop",
@@ -555,7 +555,7 @@
       "scanned": 214,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "bjps",
@@ -566,7 +566,7 @@
       "scanned": 80,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "cps",
@@ -577,7 +577,7 @@
       "scanned": 69,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "pa",
@@ -588,7 +588,7 @@
       "scanned": 43,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "asr",
@@ -599,18 +599,18 @@
       "scanned": 43,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "ajs",
       "provider": "Crossref公共索引",
       "url": "https://api.crossref.org/journals/0002-9602/works",
-      "count": 101,
-      "index_total": 101,
-      "scanned": 101,
+      "count": 114,
+      "index_total": 114,
+      "scanned": 114,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "sf",
@@ -621,18 +621,18 @@
       "scanned": 208,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "esr",
       "provider": "Crossref公共索引",
       "url": "https://api.crossref.org/journals/0266-7215/works",
-      "count": 41,
-      "index_total": 41,
-      "scanned": 41,
+      "count": 43,
+      "index_total": 43,
+      "scanned": 43,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "io",
@@ -643,29 +643,29 @@
       "scanned": 42,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "isq",
       "provider": "Crossref公共索引",
       "url": "https://api.crossref.org/journals/0020-8833/works",
-      "count": 109,
-      "index_total": 109,
-      "scanned": 109,
+      "count": 110,
+      "index_total": 110,
+      "scanned": 110,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jcr",
       "provider": "Crossref公共索引",
       "url": "https://api.crossref.org/journals/0022-0027/works",
-      "count": 60,
-      "index_total": 60,
-      "scanned": 60,
+      "count": 59,
+      "index_total": 59,
+      "scanned": 59,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jpr",
@@ -676,7 +676,7 @@
       "scanned": 0,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "is",
@@ -687,7 +687,7 @@
       "scanned": 32,
       "complete_index": true,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jjyj",
@@ -697,8 +697,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/0577-9154/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/0577-9154/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "glsj",
@@ -708,8 +708,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1002-5502/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1002-5502/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "sjjj",
@@ -719,8 +719,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1002-9621/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1002-9621/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jjxjk",
@@ -730,8 +730,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/2095-1086/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/2095-1086/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "zggyjj",
@@ -741,8 +741,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1006-480X/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1006-480X/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "sljj",
@@ -752,8 +752,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1000-3894/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1000-3894/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "shxyj",
@@ -763,8 +763,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1002-5936/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1002-5936/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jjdl",
@@ -774,8 +774,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1000-8462/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1000-8462/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "sjjjyzz",
@@ -785,8 +785,8 @@
       "index_total": null,
       "scanned": 0,
       "complete_index": false,
-      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1006-9550/works?filter=from-pub-date%3A2025-12-23%2Cuntil-pub-date%3A2026-12-24%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00"
+      "error": "404 Client Error: Not Found for url: https://api.crossref.org/journals/1006-9550/works?filter=from-pub-date%3A2025-12-24%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article&rows=500&cursor=%2A",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00"
     },
     {
       "source_id": "jjyj",
@@ -796,7 +796,7 @@
       "scanned": 2,
       "complete_index": false,
       "error": "https://jjyj.cbpt.cnki.net/portal 500 Server Error: Internal Server Error for url: https://jjyj.cbpt.cnki.net/portal；https://www.erj.cn/ HTTPSConnectionPool(host='www.erj.cn', port=443): Max retries exceeded with url: / (Caused by NewConnectionErr",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [],
       "note": "公开页有界采集；不代表完整目录。知网交互搜索可在网站中打开。"
     },
@@ -808,7 +808,7 @@
       "scanned": 2,
       "complete_index": false,
       "error": "https://www.mwm.net.cn/ HTTPSConnectionPool(host='www.mwm.net.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeo",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [
         {
           "url": "https://glsj.cbpt.cnki.net/portal",
@@ -826,7 +826,7 @@
       "scanned": 10,
       "complete_index": false,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [
         {
           "url": "https://sjjj.magtech.com.cn/CN/current",
@@ -859,7 +859,7 @@
       "scanned": 4,
       "complete_index": false,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [
         {
           "url": "https://www.nsd.pku.edu.cn/cbw/jjxjk/qkml/index.htm",
@@ -892,7 +892,7 @@
       "scanned": 2,
       "complete_index": false,
       "error": "https://ggyy.cbpt.cnki.net/portal 500 Server Error: Internal Server Error for url: https://ggyy.cbpt.cnki.net/portal；https://www.ciejournal.org/ HTTPSConnectionPool(host='www.ciejournal.org', port=443): Max retries exceeded with url: / (Caused by SSLError",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [],
       "note": "公开页有界采集；不代表完整目录。知网交互搜索可在网站中打开。"
     },
@@ -904,26 +904,26 @@
       "scanned": 12,
       "complete_index": false,
       "error": "https://sljy.cbpt.cnki.net/portal 500 Server Error: Internal Server Error for url: https://sljy.cbpt.cnki.net/portal",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [
         {
           "url": "https://www.jqte.net/sljjjsjjyj/ch/index.aspx",
-          "bytes": 70234,
+          "bytes": 70438,
           "title": "《数量经济技术经济研究》编辑部"
         },
         {
-          "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261101&flag=1",
-          "bytes": 24054,
+          "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261201&flag=1",
+          "bytes": 25162,
           "title": "《数量经济技术经济研究》编辑部"
         },
         {
-          "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261102&flag=1",
-          "bytes": 23185,
+          "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261202&flag=1",
+          "bytes": 24778,
           "title": "《数量经济技术经济研究》编辑部"
         },
         {
-          "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261103&flag=1",
-          "bytes": 24348,
+          "url": "https://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20261203&flag=1",
+          "bytes": 24827,
           "title": "《数量经济技术经济研究》编辑部"
         }
       ],
@@ -937,7 +937,7 @@
       "scanned": 15,
       "complete_index": false,
       "error": "https://shxj.cbpt.cnki.net/portal 500 Server Error: Internal Server Error for url: https://shxj.cbpt.cnki.net/portal；https://shxyj.ajcass.com/Magazine/IndexDir 404 Client Error: Not Found for url: https://shxyj.ajcass.com/Magazine/IndexDir",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [
         {
           "url": "https://shxyj.ajcass.com/",
@@ -970,7 +970,7 @@
       "scanned": 34,
       "complete_index": false,
       "error": "",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [
         {
           "url": "https://www.jjdl.com.cn/CN/current",
@@ -1003,7 +1003,7 @@
       "scanned": 2,
       "complete_index": false,
       "error": "https://sjjz.cbpt.cnki.net/portal 500 Server Error: Internal Server Error for url: https://sjjz.cbpt.cnki.net/portal；https://www.iwep.org.cn/cbw/cbw_xsqk/xsqk_sjjjyzzy/ HTTPSConnectionPool(host='www.iwep.org.cn', port=443): Max retries exceeded with url: /cbw/cbw_xsqk/xsqk_sjjjy",
-      "checked_at": "2026-12-24T06:27:18.951041+00:00",
+      "checked_at": "2026-12-25T06:34:18.063601+00:00",
       "pages": [],
       "note": "公开页有界采集；不代表完整目录。知网交互搜索可在网站中打开。"
     }
